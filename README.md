@@ -94,7 +94,7 @@ An emotion-aware conversational system exploring more human-centred interaction.
 
 `Python` · `LLMs`
 
-[view project →](https://github.com/Keertilata20/talkspace-ai)
+[view project ](https://github.com/Keertilata20/talkspace-ai)
 
 </td>
 
