@@ -130,7 +130,7 @@ A prototype exploring continuous authentication through behavioural signals.
 
 `Security` · `Behavioural Biometrics`
 
-[view project →](https://github.com/Keertilata20/zero-trust-auth)
+[view project ](https://github.com/Keertilata20/zero-trust-auth)
 
 </td>
 
