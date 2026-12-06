@@ -51,7 +51,7 @@ Understanding how behavioural signals can reveal meaningful patterns.
 **02 — Adaptive Systems**  
 Exploring how systems can respond to changing context instead of relying entirely on fixed rules.
 
-**03 — Human–AI Interaction**  
+**03 — Human-AI Interaction**  
 Thinking about how intelligent systems can interact with people in useful and meaningful ways.
 
 ---
