@@ -112,7 +112,7 @@ An emotion-aware conversational system exploring more human-centred interaction.
 
 Exploring developer activity, coding rhythms and interaction patterns.
 
-`JavaScript` · `Behavioural Analysis`
+`JavaScript` · `Behavioral Analysis`
 
 [view project ](https://github.com/Keertilata20/Behavioural-Activity-Monitor)
 
