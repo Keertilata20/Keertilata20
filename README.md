@@ -94,7 +94,7 @@ An emotion-aware conversational system exploring more human-centred interaction.
 
 `Python` · `LLMs`
 
-[view project ](https://github.com/Keertilata20/talkspace-ai)
+[view ](https://github.com/Keertilata20/talkspace-ai)
 
 </td>
 
@@ -114,7 +114,7 @@ Exploring developer activity, coding rhythms and interaction patterns.
 
 `JavaScript` · `Behavioral Analysis`
 
-[view project ](https://github.com/Keertilata20/Behavioural-Activity-Monitor)
+[view ](https://github.com/Keertilata20/Behavioural-Activity-Monitor)
 
 </td>
 
@@ -130,7 +130,7 @@ A prototype exploring continuous authentication through behavioural signals.
 
 `Security` · `Behavioural Biometrics`
 
-[view project ](https://github.com/Keertilata20/zero-trust-auth)
+[view ](https://github.com/Keertilata20/zero-trust-auth)
 
 </td>
 
