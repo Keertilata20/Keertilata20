@@ -78,7 +78,7 @@ An interactive desktop companion that reacts to your activity, applications and 
 
 `JavaScript` · `Interactive Systems`
 
-[↗ explore the project](https://github.com/Keertilata20/Naruto-Desktop-Pet)
+[ explore the project](https://github.com/Keertilata20/Naruto-Desktop-Pet)
 
 </td>
 
